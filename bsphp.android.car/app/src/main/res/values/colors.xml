@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#1565C0</color>
+    <color name="md_theme_primary_container">#E3F2FD</color>
+    <color name="car_page_end">#F6FBFF</color>
+    <color name="car_card_stroke_weak">#331565C0</color>
+</resources>

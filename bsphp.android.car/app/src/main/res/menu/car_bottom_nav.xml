@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_card"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="制作卡密登陆" />
+    <item
+        android:id="@+id/nav_machine"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="机器码账号" />
+</menu>

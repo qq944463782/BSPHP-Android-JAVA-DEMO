@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="mibao_questions">
+        <item>你最喜欢的颜色？</item>
+        <item>你母亲的名字？</item>
+        <item>你父亲的名字？</item>
+        <item>你的出生地？</item>
+        <item>你最喜欢的食物？</item>
+        <item>你的小学名称？</item>
+        <item>自定义问题</item>
+    </string-array>
+</resources>
